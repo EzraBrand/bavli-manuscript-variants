@@ -1,0 +1,5 @@
+raw/
+__pycache__/
+# these quote the manuscript transcriptions (Friedberg Project): kept locally only
+out/Bavli_names_4_tractates.csv
+out/Avodah_Zarah_names.csv
