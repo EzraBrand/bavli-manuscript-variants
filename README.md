@@ -1,6 +1,6 @@
 # Bavli manuscript variants: counts from AlHaTorah's manuscript readings
 
-Two studies of how the Vilna Talmud differs from the manuscripts and the early prints, made from the manuscript
+Studies of how the Vilna Talmud differs from the manuscripts and the early prints, made from the manuscript
 readings that AlHaTorah shows in its Bavli reader (`shas.alhatorah.org`, panel "כתבי יד"). The readings are the
 transcriptions of the **Friedberg Jewish Manuscript Society (Hachi Garsinan)**, shown on AlHaTorah by courtesy of the
 Friedberg Project. This repository holds the scripts, the counts and the summaries; it does **not** hold the
@@ -34,7 +34,18 @@ Earlier work: the רבה/רבא question is old (S. Y. Friedman, *Sinai* 110, 19
 Hebrew*), and Joshua Waxman's *Scribal Error* blog and Girsology site read single passages with the same Friedberg
 data. A count by witness across whole tractates was not found in print.
 
-## 2. Censorship: Venice 1520 against Vilna (Avodah Zarah)
+## 2. Where the witnesses differ most (four tractates)
+
+A word distance for each segment: of the manuscripts from Vilna, and of the manuscripts from each other. Berakhot is
+the most fluid tractate, and its chapters 8–9 the most fluid part of it. The mishnah is the most stable layer and the
+anonymous discussion the least, in every tractate (small gaps). The most fluid passages are mostly aggadah: Bar Hedya
+the dream interpreter (Berakhot 56a), the charms of Shabbat 67a, the stories of Avodah Zarah 18a and Bava Metzia
+85b–86a. 278 segments where the manuscripts agree but Vilna differs; in about a third, Venice already has Vilna's text.
+
+- Summary and method: [`out/variation_clusters_summary.md`](out/variation_clusters_summary.md)
+- Script: [`scripts/variants.js`](scripts/variants.js)
+
+## 3. Censorship: Venice 1520 against Vilna (Avodah Zarah)
 
 717 places where Vilna has a censor's word (עובד כוכבים, עבודת כוכבים, מומר, an omission of ישו הנוצרי …) where the
 uncensored Venice print has גוי, עבודה זרה, משומד; at least one manuscript agrees with Venice in 84%. The patterns
