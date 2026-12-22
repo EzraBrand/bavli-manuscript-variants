@@ -70,7 +70,7 @@ Fetch slowly and only what you need: the data belongs to the Friedberg Project a
 
 ## Notes
 
-- The segment numbers are AlHaTorah's (about 17 a page side), not Sefaria's.
+- The segment numbers are Sefaria's (the Steinsaltz segments): of 761 places in Avodah Zarah, 755 have the same number, checked 22-Dec-2026. The other six are on two page sides that open with a chapter heading (2a and 62a), which AlHaTorah counts as a segment, so its number is one higher there.
 - The rates are against Vilna, not against an original text, and are an upper bound (see the limits in each summary).
 - Code: MIT ([`LICENSE`](LICENSE)). The counts and summaries: CC BY 4.0. The manuscript readings themselves are not
   in this repository and are not covered by these licences.

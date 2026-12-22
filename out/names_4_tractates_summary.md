@@ -90,7 +90,7 @@ By witness (another sage / names read):
 - The witnesses differ from tractate to tractate, so the rates of two tractates compare different manuscripts.
 - The name list is by hand (about 165 names).
 - The rates are against Vilna, not against an original text.
-- AlHaTorah's segment numbers are not Sefaria's.
+- AlHaTorah's segment numbers are Sefaria's, except on a page side that opens with a chapter heading (one higher there); see the README.
 - The list of all 11,382 differences is `out/Bavli_names_4_tractates_pairs.csv`: the name in Vilna, the name in the
   witness (as the script reads it), the kind, the Vilna words before it, and a link to AlHaTorah
   (`main_witness` = yes for the witnesses in the tables above). The manuscript text itself is not included: read it

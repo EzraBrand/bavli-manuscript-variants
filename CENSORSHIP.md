@@ -26,7 +26,7 @@ Friedberg Project / Hachi Garsinan).
 - Precision: a random sample of 20 rows was 20 real changes of censorship. Three rows read by hand were not, and
   are left out (listed in `scripts/process.py`: "אדום" as the colour red; a spelling).
 
-Columns: `ref` (AlHaTorah's segment number: **not** Sefaria's), `kind`, `venice_1520`, `vilna`, `pattern`,
+Columns: `ref` (AlHaTorah's segment number, the same as Sefaria's; see the notes below), `kind`, `venice_1520`, `vilna`, `pattern`,
 `pesaro_1509` (Venice / Vilna / other), `mss_with_venice`, `mss_with_vilna`, `n_mss`, `context` (Vilna words around
 the change), `alhatorah` (link to the page).
 
@@ -65,7 +65,7 @@ Note (20-Dec-2026): the rules found here are already known. Hillel Gershuni's li
 - The readings are AlHaTorah's transcriptions (Friedberg Project). Their terms of use for bulk download were not
   checked; the fetch was one tractate, for research. Publish counts, references and short words, not the
   transcriptions.
-- AlHaTorah's segment numbers differ from Sefaria's; to join this with the Sefaria-based maps, match by text.
+- AlHaTorah's segment numbers are Sefaria's (the Steinsaltz segments): of 761 places in Avodah Zarah, 755 have the same number, checked 22-Dec-2026. The other six are on two page sides that open with a chapter heading (2a and 62a), which AlHaTorah counts as a segment, so its number is one higher there. So the lists can be joined with Sefaria-based data by number.
 
 ## Run again
 
